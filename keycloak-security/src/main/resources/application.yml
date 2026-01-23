@@ -1,0 +1,13 @@
+# Keycloak Security Library Default Configuration
+# Override these values in your application
+
+fpo:
+  security:
+    enabled: true
+    keycloak:
+      base-url: http://localhost:8081/realms/fpo-platform
+    excluded-uris: /actuator/health,/actuator/info,/swagger-ui,/v3/api-docs
+
+logging:
+  level:
+    com.fpo.app.keycloaksecurity: INFO

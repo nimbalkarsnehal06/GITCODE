@@ -1,0 +1,14 @@
+com\fpo\app\keycloaksecurity\exception\TokenExpiredException.class
+com\fpo\app\keycloaksecurity\exception\UnauthorizedAccessException.class
+com\fpo\app\keycloaksecurity\config\KeycloakSecurityProperties.class
+com\fpo\app\keycloaksecurity\exception\SecurityException.class
+com\fpo\app\keycloaksecurity\jwt\JwtValidator.class
+com\fpo\app\keycloaksecurity\config\KeycloakSecurityAutoConfiguration.class
+com\fpo\app\keycloaksecurity\context\SecurityContextHolder.class
+com\fpo\app\keycloaksecurity\aspect\SecurityAspect.class
+com\fpo\app\keycloaksecurity\config\KeycloakSecurityProperties$Keycloak.class
+com\fpo\app\keycloaksecurity\annotation\Securable.class
+com\fpo\app\keycloaksecurity\exception\InvalidTokenException.class
+com\fpo\app\keycloaksecurity\exception\RealmExtractionException.class
+com\fpo\app\keycloaksecurity\filter\SecurityContextFilter.class
+com\fpo\app\keycloaksecurity\config\SecurityExceptionHandler.class
